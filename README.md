@@ -1,59 +1,48 @@
-# AngularStateManagement
+# Angular State Management Practice
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.0.6.
+This is my practice project where I have implemented different ways to handle data in Angular. The main goal was to understand the difference between **NgRx** (Redux pattern) and **BehaviorSubject** (Service approach).
 
-## Development server
+##  What is inside this project?
 
-To start a local development server, run:
+### 1. Counter App (Using NgRx)
+I created a simple counter to learn how global state works.
+* **Logic:** Used Actions to trigger events and Reducers to update the state.
+* **Why:** To understand how data flows in a Redux-based architecture.
 
-```bash
-ng serve
-```
+### 2. Data Sharing (Using BehaviorSubject)
+This example shows how to pass data between two components that are not parent-child (Sibling communication).
+* **Sender Component:** Takes user input.
+* **Receiver Component:** Automatically shows the data without button clicks.
+* **Logic:** Used a shared Service with `BehaviorSubject`.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### 3. Real-time Search (RxJS Operators)
+I implemented a search box that filters a list while typing.
+* **Optimization:** Used `debounceTime` (300ms) to avoid calling the logic on every single keystroke.
+* **Logic:** Used `distinctUntilChanged` to prevent duplicate searches.
 
-## Code scaffolding
+---
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+##  How to Run Locally
 
-```bash
-ng generate component component-name
-```
+If you want to check the code on your system:
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+1.  **Clone the repo:**
+    ```bash
+    git clone [https://github.com/ashoukkavle/AngularStateManagement.git](https://github.com/ashoukkavle/AngularStateManagement.git)
+    ```
 
-```bash
-ng generate --help
-```
+2.  **Install packages:**
+    ```bash
+    npm install
+    ```
 
-## Building
+3.  **Start the server:**
+    ```bash
+    ng serve
+    ```
+    Then open `http://localhost:4200/` in your browser.
 
-To build the project run:
+---
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+###  Note
+This project helps in understanding when to use a proper State Management library (like NgRx) versus a simple Service-based approach.
