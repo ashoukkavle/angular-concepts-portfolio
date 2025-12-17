@@ -20,6 +20,14 @@ I implemented a search box that filters a list while typing.
 * **Optimization:** Used `debounceTime` (300ms) to avoid calling the logic on every single keystroke.
 * **Logic:** Used `distinctUntilChanged` to prevent duplicate searches.
 
+
+### 4. Route Guards (Security & Authentication)
+I implemented a security feature to protect specific pages (like an Admin Dashboard).
+* **Feature:** Created a "Fake Login" system.
+* **Logic:** Used Angular's `CanActivate` Route Guard.
+    * If the user is **Logged In** → They can open the Admin Page.
+    * If the user is **Guest** → Access is blocked, and they get an alert.
+* **Why:** To understand how to restrict access to sensitive pages in Angular.
 ---
 
 ##  How to Run Locally
