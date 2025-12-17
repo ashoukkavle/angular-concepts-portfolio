@@ -1,0 +1,50 @@
+<div class="app-container">
+      
+      <aside class="sidebar">
+        <div class="brand">
+          <h2>👨‍💻 My Portfolio</h2>
+        </div>
+        
+        <nav class="nav-links">
+          <ul>
+            <li>
+              <a routerLink="/ngrx-counter" routerLinkActive="active-link">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19v-9.5a2.5 2.5 0 0 1 5 0v9.5"></path>
+                  <path d="M14 19v-5.5a2.5 2.5 0 0 1 5 0v5.5"></path>
+                  <path d="M4 15h5"></path>
+                  <path d="M14 15h5"></path>
+                </svg>
+                <span>NgRx Counter</span>
+              </a>
+            </li>
+
+            <li>
+              <a routerLink="/subject-demo" routerLinkActive="active-link">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 1l4 4-4 4"></path>
+                  <path d="M3 11V9a4 4 0 0 1 4-4h14"></path>
+                  <path d="M7 23l-4-4 4-4"></path>
+                  <path d="M21 13v2a4 4 0 0 1-4 4H3"></path>
+                </svg>
+                <span>BehaviorSubject</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        
+        <div class="footer">
+          <p>Angular Practice 2025</p>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="top-bar">
+          <h3>Dashboard</h3>
+        </header>
+        <div class="content-wrapper">
+          <router-outlet></router-outlet>
+        </div>
+      </main>
+      
+    </div>
