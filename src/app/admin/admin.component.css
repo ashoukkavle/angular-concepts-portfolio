@@ -1,0 +1,4 @@
+.admin-box{
+    border: 2px solid red; padding: 20px; background: #fff0f0; border-radius: 8px;
+}
+.secret-data { background: #000; color: #0f0; padding: 10px; margin-top: 10px; font-family: monospace; }

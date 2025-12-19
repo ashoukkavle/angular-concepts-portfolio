@@ -9,29 +9,44 @@
           <ul>
             <li>
               <a routerLink="/ngrx-counter" routerLinkActive="active-link">
-                <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M4 19v-9.5a2.5 2.5 0 0 1 5 0v9.5"></path>
-                  <path d="M14 19v-5.5a2.5 2.5 0 0 1 5 0v5.5"></path>
-                  <path d="M4 15h5"></path>
-                  <path d="M14 15h5"></path>
-                </svg>
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19v-9.5a2.5 2.5 0 0 1 5 0v9.5"></path><path d="M14 19v-5.5a2.5 2.5 0 0 1 5 0v5.5"></path><path d="M4 15h5"></path><path d="M14 15h5"></path></svg>
                 <span>NgRx Counter</span>
               </a>
             </li>
 
             <li>
               <a routerLink="/subject-demo" routerLinkActive="active-link">
-                <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M17 1l4 4-4 4"></path>
-                  <path d="M3 11V9a4 4 0 0 1 4-4h14"></path>
-                  <path d="M7 23l-4-4 4-4"></path>
-                  <path d="M21 13v2a4 4 0 0 1-4 4H3"></path>
-                </svg>
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 1l4 4-4 4"></path><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><path d="M7 23l-4-4 4-4"></path><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>
                 <span>BehaviorSubject</span>
+              </a>
+            </li>
+
+            <li>
+              <a routerLink="/search-demo" routerLinkActive="active-link">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <span>RxJS Search</span>
+              </a>
+            </li>
+
+            <li>
+              <a routerLink="/admin" routerLinkActive="active-link">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                <span>Admin (Guard)</span>
               </a>
             </li>
           </ul>
         </nav>
+
+        <div class="auth-box">
+          <p>Status: 
+            <strong [style.color]="auth.isAuthenticated() ? '#2ecc71' : '#e74c3c'">
+              {{ auth.isAuthenticated() ? 'Logged In' : 'Guest' }}
+            </strong>
+          </p>
+          <button (click)="toggleLogin()" [class.logout-btn]="auth.isAuthenticated()">
+            {{ auth.isAuthenticated() ? 'Logout 🔴' : 'Login 🟢' }}
+          </button>
+        </div>
         
         <div class="footer">
           <p>Angular Practice 2025</p>

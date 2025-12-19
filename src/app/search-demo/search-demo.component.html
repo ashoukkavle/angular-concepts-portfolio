@@ -1,0 +1,21 @@
+<div class="search-container">
+  <h2>🔍 Real-time Search</h2>
+  <p>Type to filter frameworks (e.g., "ang"). Notice the delay (Debounce).</p>
+
+  <input 
+    [formControl]="searchControl" 
+    type="text" 
+    placeholder="Search frameworks..." 
+    class="search-box"
+  >
+
+  <ul class="results">
+    <li *ngFor="let item of filteredFrameworks$ | async">
+      {{ item }}
+    </li>
+  </ul>
+  
+  <div *ngIf="(filteredFrameworks$ | async)?.length === 0" class="no-results">
+    No results found.
+  </div>
+</div>
